@@ -2,7 +2,7 @@
   <img src="assets/banner.svg" alt="Kewin Marchand — développeur front-end" width="100%">
 </p>
 
-> Huit ans de front-end en React et TypeScript, dont trois comme référent front-end. Mon terrain : des applications que les équipes peuvent faire évoluer sans casse — design system, revue de code, tests end-to-end.
+> Huit ans d’expérience en développement front-end, spécialisé en plateformes e‑commerce. Je conçois des applications web responsives, performantes et maintenables, en lien étroit avec le back-end et les équipes métier — design system, revue de code, tests end-to-end.
 
 > **♿ Accessibilité numérique (RGAA)**  
 > Référent sur les sujets d’accessibilité, j’ai notamment été en charge de l’audit de solutions bancaires, puis de leur remédiation — en direct dans le code ou en tant qu’expert et force de proposition auprès des équipes. De façon générale, sur l’ensemble des projets, j’accorde une attention particulière à l’accessibilité (RGAA/WCAG), de la conception à la mise en conformité.
@@ -77,7 +77,7 @@
 | **Accessibilité** | RGAA 4.1 et WCAG 2.1 AA au quotidien, audits |
 | **Back consommé** | API REST, Symfony et API Platform, types générés depuis OpenAPI, Node.js |
 | **Outillage** | Git, GitHub, GitLab, Docker, Sentry, GA4, Matomo |
-| **IA** | Claude Code au quotidien : contexte projet versionné, agents de développement, de relecture et de recette, hooks de contrôle avant commit |
+| **IA** | Claude Code au quotidien : contexte projet versionné, agents IA dédiés au développement, à la relecture de code et à la recette via un harnais de travail, hooks de contrôle avant commit |
 
 Ce que je ne fais pas : modélisation de bases de données, administration système, développement back-end.
 
