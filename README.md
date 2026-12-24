@@ -5,7 +5,7 @@
 > Huit ans d’expérience en développement front-end, spécialisé en plateformes e‑commerce. Je conçois des applications web responsives, performantes et maintenables, en lien étroit avec le back-end et les équipes métier — design system, revue de code, tests end-to-end.
 
 > **♿ Accessibilité numérique (RGAA)**  
-> Référent sur les sujets d’accessibilité, j’ai notamment été en charge de l’audit de solutions bancaires, puis de leur remédiation — en direct dans le code ou en tant qu’expert et force de proposition auprès des équipes. De façon générale, sur l’ensemble des projets, j’accorde une attention particulière à l’accessibilité (RGAA/WCAG), de la conception à la mise en conformité.
+> J’ai réalisé des audits RGAA partiels, notamment sur des solutions bancaires, puis contribué à leur remédiation, directement dans le code ou en conseil auprès des équipes. De façon générale, sur l’ensemble des projets, j’accorde une attention particulière à l’accessibilité (RGAA/WCAG), de la conception à la mise en conformité.
 
 ## ✦ Mes réalisations professionnelles
 
@@ -93,8 +93,9 @@ Ce que je ne fais pas : modélisation de bases de données, administration syst�
 <tr><td style="white-space:nowrap">2018 &rarr; 2026</td><td><b>Développeur front-end et référent front-end</b></td><td>PURJUS Communication, agence digitale</td></tr>
 <tr><td style="white-space:nowrap">2017 &rarr; 2018</td><td><b>Formateur « Web designer »</b></td><td>AFPA</td></tr>
 <tr><td style="white-space:nowrap">2017</td><td><b>Intégrateur web</b></td><td>Agence Hors Pistes</td></tr>
-<tr><td style="white-space:nowrap">2015 &rarr; 2017</td><td><b>Infographiste paysager</b></td><td>Star's Jardin, Thibaud de Beschart</td></tr>
+<tr><td style="white-space:nowrap">2016 &rarr; 2017</td><td><b>Graphiste, missions ponctuelles</b></td><td>Star's Jardin</td></tr>
 <tr><td style="white-space:nowrap">2015</td><td>Vendeur conseil jardinerie</td><td>Botanic</td></tr>
+<tr><td style="white-space:nowrap">2014</td><td><b>Stagiaire infographiste</b></td><td>De Beschart et Samson, paysagistes</td></tr>
 <tr><td style="white-space:nowrap">2010 &rarr; 2013</td><td>Ouvrier paysagiste</td><td>Les Jardins Sestian</td></tr>
 <tr><td style="white-space:nowrap">2005 &rarr; 2010</td><td>Jardinier-paysagiste</td><td>Particuliers employeurs (CESU)</td></tr>
 <tr><td style="white-space:nowrap">1999 &rarr; 2005</td><td>Apprenti paysagiste, du BEPA au BTSA</td><td>Jardin Vert</td></tr>
